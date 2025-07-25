@@ -109,7 +109,7 @@ mkdir -p ~/minecraft-deployments
 cd ~/minecraft-deployments
 
 # Download latest release (replace VERSION with latest)
-wget https://github.com/YOUR_USERNAME/minecraft-server-manager/releases/download/v2.0.0/minecraft-server-manager-20241201-120000.tar.gz
+wget https://github.com/ulen7/mc_servermanager/archive/refs/tags/v1.0.tar.gz
 
 # Extract package
 tar -xzf minecraft-server-manager-*.tar.gz
@@ -137,7 +137,7 @@ mkdir -p ~/minecraft-server-manager/deployment/templates/web-console/{src,views,
 cd ~/minecraft-server-manager/deployment
 
 # Download the deployment script
-wget https://raw.githubusercontent.com/YOUR_USERNAME/minecraft-server-manager/main/deployment/mc-deploy-wizard.sh
+wget https://raw.githubusercontent.com/ulen7/mc_servermanager/main/deployment/mc-deploy-wizard.sh
 
 # Make it executable
 chmod +x mc-deploy-wizard.sh
