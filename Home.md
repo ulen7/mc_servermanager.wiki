@@ -5,7 +5,7 @@
 <p><strong>The complete guide to deploying and managing lightweight Minecraft servers with an intuitive web console</strong></p>
 </blockquote>
 <p><img src="https://img.shields.io/badge/Status-Active%20Development-green" alt="Project Status">
-<img src="https://img.shields.io/badge/Version-2.0.0-blue" alt="Version">
+<img src="https://img.shields.io/badge/Version-1.0.0-blue" alt="Version">
 <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License"></p>
 <hr>
 <h2><strong>What is Minecraft Server Manager?</strong></h2>
