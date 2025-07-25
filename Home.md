@@ -73,7 +73,7 @@ chmod +x mc-deploy-wizard.sh
 <li>✅ Automatic backups (optional)</li>
 <li>✅ Secure remote access (optional)</li>
 </ul>
-<p><strong><a href="https://claude.ai/chat/Installation-Guide">Complete Installation Guide</a></strong></p>
+<p><strong><a href="https://github.com/ulen7/mc_servermanager/wiki/Installation">Complete Installation Guide</a></strong></p>
 <hr>
 <h2><strong>Documentation</strong></h2>
 <h3><strong>Getting Started</strong></h3>
