@@ -62,7 +62,7 @@
 </ul>
 <h3><strong>Installation (5 minutes)</strong></h3>
 <pre><code class="language-bash"># Download and run the deployment wizard
-wget https://github.com/ulen7/mc_servermanager/archive/refs/tags/v1.0.zip
+wget https://raw.githubusercontent.com/ulen7/mc_servermanager/main/deployment/mc-deploy-wizard.sh
 chmod +x mc-deploy-wizard.sh
 ./mc-deploy-wizard.sh
 </code></pre>
