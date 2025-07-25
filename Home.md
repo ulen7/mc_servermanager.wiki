@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/Version-2.0.0-blue" alt="Version">
 <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License"></p>
 <hr>
-<h2>🌟 <strong>What is Minecraft Server Manager?</strong></h2>
+<h2><strong>What is Minecraft Server Manager?</strong></h2>
 <p>Minecraft Server Manager is a <strong>complete deployment solution</strong> that combines:</p>
 <ul>
 <li><strong>Automated Minecraft server setup</strong> with support for Vanilla, Fabric, Spigot, and Paper</li>
@@ -20,15 +20,15 @@
 </ul>
 <p>Perfect for <strong>home servers</strong>, <strong>small communities</strong>, and <strong>learning projects</strong>!</p>
 <hr>
-<h2>✨ <strong>Key Features</strong></h2>
-<h3>🎯 <strong>One-Click Deployment</strong></h3>
+<h2><strong>Key Features</strong></h2>
+<h3><strong>One-Click Deployment</strong></h3>
 <ul>
 <li>Interactive setup wizard handles everything</li>
 <li>No manual Docker configuration required</li>
 <li>Supports multiple server types and versions</li>
 <li>Automatic port management and conflict detection</li>
 </ul>
-<h3>🌐 <strong>Web Management Console</strong></h3>
+<h3><strong>Web Management Console</strong></h3>
 <ul>
 <li><strong>Real-time log streaming</strong> via WebSocket</li>
 <li><strong>Server control</strong> - Start, stop, restart with buttons</li>
@@ -36,7 +36,7 @@
 <li><strong>Secure authentication</strong> - Protected admin access</li>
 <li><strong>Mobile-friendly</strong> interface for on-the-go management</li>
 </ul>
-<h3>🔧 <strong>Advanced Features</strong></h3>
+<h3><strong>Advanced Features</strong></h3>
 <ul>
 <li><strong>Geyser integration</strong> for Bedrock Edition compatibility</li>
 <li><strong>Tailscale VPN</strong> for secure remote access</li>
@@ -44,7 +44,7 @@
 <li><strong>Resource monitoring</strong> and health checks</li>
 <li><strong>Modding support</strong> with automatic mod installation</li>
 </ul>
-<h3>🚀 <strong>Developer-Friendly</strong></h3>
+<h3><strong>Developer-Friendly</strong></h3>
 <ul>
 <li><strong>Open source</strong> and fully customizable</li>
 <li><strong>Extensible architecture</strong> for adding new features</li>
@@ -52,7 +52,7 @@
 <li><strong>Active development</strong> with planned feature roadmap</li>
 </ul>
 <hr>
-<h2>📚 <strong>Quick Start Guide</strong></h2>
+<h2><strong>Quick Start Guide</strong></h2>
 <h3><strong>Prerequisites</strong></h3>
 <ul>
 <li>Ubuntu 20.04+ (or compatible Linux distribution)</li>
@@ -73,10 +73,10 @@ chmod +x mc-deploy-wizard.sh
 <li>✅ Automatic backups (optional)</li>
 <li>✅ Secure remote access (optional)</li>
 </ul>
-<p>👉 <strong><a href="https://claude.ai/chat/Installation-Guide">Complete Installation Guide</a></strong></p>
+<p><strong><a href="https://claude.ai/chat/Installation-Guide">Complete Installation Guide</a></strong></p>
 <hr>
-<h2>📖 <strong>Documentation</strong></h2>
-<h3>🚀 <strong>Getting Started</strong></h3>
+<h2><strong>Documentation</strong></h2>
+<h3><strong>Getting Started</strong></h3>
 
 Guide | Description | Time
 -- | -- | --
@@ -86,17 +86,17 @@ First Steps | Configure and customize your server | 10 min
 
 
 <hr>
-<h2>🚀 <strong>Ready to Get Started?</strong></h2>
-<h3><strong>🎯 New to Minecraft Servers?</strong></h3>
+<h2><strong>Ready to Get Started?</strong></h2>
+<h3><strong>New to Minecraft Servers?</strong></h3>
 <p>Start with our <strong><a href="https://claude.ai/chat/Quick-Start">Quick Start Guide</a></strong> - you'll have a server running in 5 minutes!</p>
-<h3><strong>🔧 Want to Customize?</strong></h3>
+<h3><strong>Want to Customize?</strong></h3>
 <p>Check out the <strong><a href="https://claude.ai/chat/Server-Configuration">Configuration Guide</a></strong> to make it yours.</p>
-<h3><strong>👨‍💻 Developer?</strong></h3>
+<h3><strong>Developer?</strong></h3>
 <p>Jump into the <strong><a href="https://claude.ai/chat/Development-Roadmap">Development Roadmap</a></strong> and start building features!</p>
-<h3><strong>❓ Need Help?</strong></h3>
+<h3><strong>Need Help?</strong></h3>
 <p>Visit our <strong><a href="https://claude.ai/chat/Troubleshooting">Troubleshooting Guide</a></strong> or join our community!</p>
 <hr>
-<h2>📄 <strong>License &amp; Credits</strong></h2>
+<h2><strong>License &amp; Credits</strong></h2>
 <h3><strong>License</strong></h3>
 <p>This project is licensed under the <strong>MIT License</strong> - see the <a href="https://github.com/YOUR_USERNAME/minecraft-server-manager/blob/main/LICENSE">LICENSE</a> file for details.</p>
 <h3><strong>Built With</strong></h3>
