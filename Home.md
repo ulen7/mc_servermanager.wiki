@@ -62,7 +62,7 @@
 </ul>
 <h3><strong>Installation (5 minutes)</strong></h3>
 <pre><code class="language-bash"># Download and run the deployment wizard
-wget https://github.com/YOUR_USERNAME/minecraft-server-manager/releases/latest/download/mc-deploy-wizard.sh
+wget https://github.com/ulen7/mc_servermanager/archive/refs/tags/v1.0.zip
 chmod +x mc-deploy-wizard.sh
 ./mc-deploy-wizard.sh
 </code></pre>
@@ -87,7 +87,7 @@ First Steps | Configure and customize your server | 10 min
 
 <h2><strong>License &amp; Credits</strong></h2>
 <h3><strong>License</strong></h3>
-<p>This project is licensed under the <strong>MIT License</strong> - see the <a href="https://github.com/YOUR_USERNAME/minecraft-server-manager/blob/main/LICENSE">LICENSE</a> file for details.</p>
+<p>This project is licensed under the <strong>MIT License</strong> - see the <a href="https://github.com/ulen7/mc_servermanager/blob/main/LICENSE">LICENSE</a> file for details.</p>
 <h3><strong>Built With</strong></h3>
 <ul>
 <li><strong><a href="https://github.com/itzg/docker-minecraft-server">itzg/minecraft-server</a></strong> - Docker Minecraft server</li>
@@ -104,7 +104,7 @@ First Steps | Configure and customize your server | 10 min
 </ul>
 <hr>
 <p><strong>🎮 Happy Gaming!</strong> | <strong>💻 Happy Coding!</strong> | <strong>🚀 Happy Learning!</strong></p>
-<p><em>Last updated: December 2024 | Version 2.0.0</em></p></body></html><!--EndFragment-->
+<p><em>Last updated: December 2024 | Version 1.0.0</em></p></body></html><!--EndFragment-->
 </body>
 
 *For feature development and contributing to the project, check out the [Development Roadmap](https://github.com/ulen7/mc_servermanager/wiki/Roadmap).*
