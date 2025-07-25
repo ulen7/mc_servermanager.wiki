@@ -408,4 +408,4 @@ docker system df
 
 **🎉 Congratulations! Your Minecraft Server Manager is now running!**
 
-*For feature development and contributing to the project, check out the [[Development Roadmap](https://claude.ai/chat/ROADMAP.md)](./ROADMAP.md).*
+*For feature development and contributing to the project, check out the [[Development Roadmap](https://github.com/ulen7/mc_servermanager/wiki/Roadmap)](./ROADMAP.md).*
