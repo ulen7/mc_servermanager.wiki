@@ -18,18 +18,18 @@
 ### **1.1 Console Experience Enhancements**
 **Estimated Time: 1-2 weeks**
 
-- [ ] **Command History Navigation**
+- [x] **Command History Navigation**
   - Use arrow keys (↑/↓) to navigate previous commands
   - Store last 50 commands in browser memory
   - *Learning: Browser localStorage, keyboard event handling*
 
-- [ ] **Log Filtering & Search**
+- [x] **Log Filtering & Search**
   - Toggle buttons: Show All | Errors Only | Player Activity | Server Events
   - Simple search box to find text in recent logs
   - Color-code different log types for easier reading
   - *Learning: JavaScript array filtering, regex basics*
 
-- [ ] **Persistent Log Buffer**
+- [x] **Persistent Log Buffer**
   - Keep last 1000 log lines even after page refresh
   - Add timestamps to all log entries
   - *Learning: Browser storage limits, data persistence*
