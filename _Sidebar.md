@@ -2,7 +2,7 @@
 
 ## Getting Started
 - 🏠 [Home](https://github.com/ulen7/mc_servermanager/wiki)
-- 📦 [Installation](https://github.com/ulen7/mc_servermanager/wiki/Installation)]
+- 📦 [Installation](https://github.com/ulen7/mc_servermanager/wiki/Installation)
 
 ## Usage
 - 💻 [How to use the console](https://github.com/ulen7/mc_servermanager/wiki)]*(Coming Soon)*
